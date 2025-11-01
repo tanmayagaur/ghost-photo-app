@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#1a1a1a">
+    <meta name="description" content="Halloween Ghost Photo App - Add spooky ghosts to your photos!">
+    <title>Ghost Photo App</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="style.css">
+    <link rel="apple-touch-icon" href="icon-192.png">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>👻 Ghost Photo App</h1>
+            <p>Capture spooky moments!</p>
+        </header>
+
+        <main>
+            <!-- Camera View -->
+            <div id="cameraView" class="camera-view">
+                <video id="video" autoplay playsinline></video>
+                <canvas id="canvas" style="display: none;"></canvas>
+                <div class="controls">
+                    <button id="captureBtn" class="btn btn-capture">📸 Take Photo</button>
+                </div>
+            </div>
+
+            <!-- Result View -->
+            <div id="resultView" class="result-view" style="display: none;">
+                <canvas id="resultCanvas"></canvas>
+                <div class="controls">
+                    <button id="shareNativeBtn" class="btn btn-share-native">🚀 Share</button>
+                    <button id="downloadBtn" class="btn btn-download">💾 Download</button>
+                </div>
+                <div class="controls">
+                    <button id="shareWhatsAppBtn" class="btn btn-whatsapp">💬 WhatsApp</button>
+                    <button id="retakeBtn" class="btn btn-retake">🔄 Take Another</button>
+                </div>
+            </div>
+
+            <!-- Loading Status -->
+            <div id="loadingStatus" class="loading-status">
+                <span id="statusText">Loading Slimer ghost...</span>
+            </div>
+
+            <!-- Error Message -->
+            <div id="errorMsg" class="error-msg" style="display: none;"></div>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
